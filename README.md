@@ -18,6 +18,8 @@ Start with the provided example. Adjust the controls and select **Update** to re
 
 ## Method
 
+The optional energy panel graphs kinetic energy, spring potential energy, and their total. Set force and damping to zero to see the conserved total. With positive damping and zero force the total falls over time.
+
 The equation is a·x″ + b·x′ + c·x = F·cos(ωt). The solver converts it to two coupled first-order equations and advances them with fourth-order Runge–Kutta. A phase portrait plots velocity against displacement.
 
 ## Verify
