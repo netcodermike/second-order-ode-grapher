@@ -11,7 +11,7 @@ Graph displacement, velocity and phase for linear forced oscillators.
 Serve the repository with Python 3, then open http://127.0.0.1:8000/ in a current browser.
 
 ```sh
-python -m http.server 8000 --bind 127.0.0.1
+python serve.py
 ```
 
 Start with the provided example. Adjust the controls and select **Update** to recompute. Sliders refresh the result as you move them.
@@ -25,3 +25,11 @@ The equation is a·x″ + b·x′ + c·x = F·cos(ωt). The solver converts it t
 ## Verify
 
 Run `node --test check.mjs` with Node.js 22 or newer. The check runs the app’s mathematical regression cases without a browser.
+
+## Frequency response · steady amplitude
+
+Sweep driving frequency relative to the natural frequency. Compare steady amplitude and damping regime. An undamped resonant response is flagged separately.
+
+Run `node --test insight.test.mjs` for additional checks.
+
+![Example of the new controls](docs/study.webp)
